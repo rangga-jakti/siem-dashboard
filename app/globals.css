@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-deep: #0b0f14;
+  --bg-panel: #121822;
+  --bg-panel-raised: #171f2b;
+  --border-hairline: #232d3b;
+  --border-strong: #2f3a4a;
+
+  --text-primary: #e7edf5;
+  --text-secondary: #8a97a8;
+  --text-muted: #566073;
+
+  --accent-cyan: #22d3b8;
+  --accent-cyan-dim: #17493f;
+
+  --sev-critical: #f2545b;
+  --sev-critical-bg: #2a1417;
+  --sev-high: #f2994a;
+  --sev-high-bg: #2a1f13;
+  --sev-medium: #f2c94c;
+  --sev-medium-bg: #2a2413;
+  --sev-low: #6fcf97;
+  --sev-low-bg: #14231b;
+}
+
+* {
+  border-color: var(--border-hairline);
+}
+
+body {
+  background: var(--bg-deep);
+  color: var(--text-primary);
+  font-family: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-mono-data {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@keyframes radar-sweep {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.radar-line {
+  position: relative;
+  overflow: hidden;
+}
+
+.radar-line::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 1px;
+  width: 40%;
+  background: linear-gradient(90deg, transparent, var(--accent-cyan), transparent);
+  animation: radar-sweep 3.5s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .radar-line::after {
+    animation: none;
+  }
+}
