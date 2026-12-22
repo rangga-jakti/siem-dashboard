@@ -69,3 +69,4 @@ npm run build
 ```
 
 GitHub Actions runs all three on every push and pull request.
+![SOC demo](docs/soc-demo.png)
