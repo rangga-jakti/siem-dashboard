@@ -4,18 +4,18 @@
 @tailwind utilities;
 
 :root {
-  --bg-deep: #0b0f14;
-  --bg-panel: #121822;
-  --bg-panel-raised: #171f2b;
-  --border-hairline: #232d3b;
-  --border-strong: #2f3a4a;
+  --bg-deep: #070a07;
+  --bg-panel: #0d120c;
+  --bg-panel-raised: #151d12;
+  --border-hairline: #22301c;
+  --border-strong: #33482a;
 
   --text-primary: #e7edf5;
   --text-secondary: #8a97a8;
   --text-muted: #566073;
 
-  --accent-cyan: #22d3b8;
-  --accent-cyan-dim: #17493f;
+  --accent-cyan: #a3e635;
+  --accent-cyan-dim: #26330f;
 
   --sev-critical: #f2545b;
   --sev-critical-bg: #2a1417;
