@@ -71,8 +71,8 @@ export default function EventsPage() {
             >
               <span className="font-mono-data truncate">{event.source}</span>
               <span className="text-[var(--text-secondary)] truncate">{event.event_type}</span>
-              <span className="font-mono-data text-[var(--text-secondary)] truncate">{event.source_ip || "—"}</span>
-              <span className="text-[var(--text-secondary)] truncate">{event.message || "—"}</span>
+              <span className="font-mono-data text-[var(--text-secondary)] truncate">{event.source_ip || "-"}</span>
+              <span className="text-[var(--text-secondary)] truncate">{event.message || "-"}</span>
               <span className="text-[var(--text-muted)] text-right whitespace-nowrap">
                 {new Date(event.received_at).toLocaleString()}
               </span>
