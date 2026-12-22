@@ -92,7 +92,7 @@ export default function AlertsPage() {
                 <p className="text-xs text-[var(--text-secondary)] mt-0.5">{alert.description}</p>
               </div>
               <span className="text-xs text-[var(--text-muted)] font-mono-data whitespace-nowrap">
-                {alert.source_ip || "—"}
+                {alert.source_ip || "-"}
               </span>
               <span className="text-xs text-[var(--text-muted)] whitespace-nowrap w-32 text-right">
                 {new Date(alert.created_at).toLocaleString()}
